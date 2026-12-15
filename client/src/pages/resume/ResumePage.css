@@ -22,7 +22,10 @@ table th {
 }
 
 .js,
-.tdd {
+.tdd,
+.tst,
+.sdd,
+.git {
   font-size: 0.72rem;
 }
 
