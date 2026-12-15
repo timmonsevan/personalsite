@@ -4,18 +4,43 @@ function ResumePage() {
   return (
     <div id="resume-page" className="panel">
       <ul>
-        <li title="Summary">
+        {/* <li title="Summary">
           <h2>Summary</h2>
           <p>
             Software Developer with experience delivering production-grade
             desktop applications in aerospace simulation environments, with a
             full-stack skill set spanning Python, Java, JavaScript, and C#.
           </p>
-        </li>
+        </li> */}
 
         <li title="Experience">
-          <h2>Professional Experience and Projects</h2>
+          <h2>Professional Experience</h2>
           <ul>
+            <li title="Drees Homes/TEKsystems">
+              <h3>Drees Homes/TEKsystems</h3>
+              <h4>Contracted Software/DevOps Engineer</h4>
+              <h5>August 2026 - Present</h5>
+              <ul>
+                <li className="dht">
+                  Modernized and adapted legacy enterprise Java and JavaScript
+                  applications to a current Linux, Oracle SQL, Java21/Spring
+                  Boot 4.1, and Node.js/React stack
+                </li>
+                <li className="dht">
+                  Engineered and employed across multiple instances a new CI/CD
+                  deployment pipeline for full stack applications using
+                  BitBucket pipelines, Oracle Container Image Registry, Podman,
+                  Trivy, SonarQube; services continuously enhanced and promoted
+                  using a simple, credential-backed tagging system from
+                  development through to production
+                </li>
+                <li className="dht">
+                  Worked in a multidisciplinary role spanning software
+                  engineering, deployment monitoring, server configuration and
+                  database integration
+                </li>
+              </ul>
+            </li>
             <li title="Wright State University">
               <h3>Wright State University</h3>
               <h4>Raider Immersion Program Software Developer Intern</h4>
@@ -23,7 +48,7 @@ function ResumePage() {
                 Wright State University-sponsored project with Booz Allen
                 Hamilton
               </h5>
-              <h5>December 2025 - Present</h5>
+              <h5>December 2025 - July 2026</h5>
               <ul>
                 <li className="bah">
                   Supported Booz Allen Hamilton's missile modeling and
@@ -48,7 +73,7 @@ function ResumePage() {
               </ul>
             </li>
 
-            <li title="Winsupply Project">
+            {/* <li title="Winsupply Project">
               <h3>Wright State University and Winsupply Inc</h3>
               <h4>GamerMatch Web API</h4>
               <h5>
@@ -72,7 +97,7 @@ function ResumePage() {
                   </p>
                 </li>
               </ul>
-            </li>
+            </li> */}
 
             <li title="Maverick's">
               <h3>Maverick's Cards and Comics</h3>
@@ -129,31 +154,31 @@ function ResumePage() {
               <tr>
                 <td>Java / Spring Boot</td>
                 <td>Database Design</td>
-                <td>Git / GitHub</td>
+                <td>DevOps</td>
               </tr>
 
               <tr>
-                <td>Python / Flask</td>
+                <td>Python/Flask</td>
                 <td>SQL / MySQL</td>
-                <td>Docker</td>
+                <td>Docker / Podman</td>
               </tr>
 
               <tr>
                 <td>C# / .NET</td>
-                <td>Unit Testing</td>
-                <td>AWS</td>
+                <td className="tst">Unit Testing / JUnit / pytest</td>
+                <td>CI/CD Pipelines</td>
               </tr>
 
               <tr>
                 <td className="js">JavaScript / Angular / React / Node</td>
-                <td className="tdd">Test Driven Development</td>
-                <td>Ubuntu Linux</td>
+                <td className="tdd">Test-Driven Development</td>
+                <td className="git">Git / GitHub / BitBucket</td>
               </tr>
 
               <tr>
                 <td>C / C++</td>
-                <td>Junit/pytest</td>
-                <td>Code Review</td>
+                <td className="sdd">Spec-Driven Development</td>
+                <td>Ubuntu Linux</td>
               </tr>
             </table>
           </div>
